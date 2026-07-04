@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maison Élodie | Your Shopping Cart</title>
+  <meta name="description" content="Review your Maison Élodie selections: timeless pieces, elegant totals, and a seamless path to checkout.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="output.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Maison Élodie",
+    "url": "/",
+    "logo": "/assets/images/logo.svg"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "/index.html" },
+      { "@type": "ListItem", "position": 2, "name": "Cart", "item": "/cart.html" }
+    ]
+  }
+  </script>
+</head>
+<body class="bg-ivory font-body text-charcoal antialiased">
+  <!-- Canonical navbar source-of-truth: copy this block unchanged to every page -->
+  <header class="sticky top-0 z-50 border-b border-charcoal/10 bg-ivory/95 backdrop-blur">
+    <nav class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8" aria-label="Main navigation">
+      <div class="flex flex-wrap items-center gap-4 py-4 md:flex-nowrap md:gap-6">
+        <a href="index.html" class="flex shrink-0 items-center rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-gold">
+          <img src="assets/images/logo.svg" alt="Maison Élodie" width="220" height="52" class="h-10 w-auto max-w-full">
+        </a>
+
+        <form class="order-3 w-full md:order-2 md:flex-1" action="catalog.html" method="get" role="search">
+          <label for="site-search-cart" class="sr-only">Search the collection</label>
+          <div class="relative">
+            <svg class="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-charcoal/45" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m21 21-4.35-4.35M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z"/></svg>
+            <input id="site-search-cart" name="query" type="search" placeholder="Search dresses, shirts, bags..." class="w-full rounded-full border border-charcoal/15 bg-white px-11 py-2.5 text-sm text-charcoal placeholder:text-charcoal/45 focus:border-burgundy focus:outline-none focus:ring-2 focus:ring-burgundy/20">
+          </div>
+        </form>
+
+        <div class="order-2 ml-auto flex items-center gap-2 md:order-3 md:ml-0">
+          <details class="group relative">
+            <summary class="inline-flex cursor-pointer list-none items-center gap-2 rounded-full border border-charcoal/15 bg-white px-4 py-2.5 text-sm font-medium text-charcoal hover:border-burgundy hover:text-burgundy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold">
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2m16-10a4 4 0 1 1-8 0 4 4 0 0 1 8 0Zm-8 0a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z"/></svg>
+              <span class="hidden sm:inline">Account</span>
+            </summary>
+            <div class="absolute right-0 top-full z-50 mt-3 hidden w-56 rounded-2xl border border-charcoal/10 bg-white p-3 shadow-lg group-open:block">
+              <p class="px-3 pb-2 text-sm font-semibold uppercase tracking-[0.24em] text-charcoal/45">Client menu</p>
+              <a href="checkout.html" class="block rounded-xl px-3 py-2 text-sm text-charcoal hover:bg-ivory hover:text-burgundy">Guest checkout</a>
+              <a href="cart.html" class="block rounded-xl px-3 py-2 text-sm text-charcoal hover:bg-ivory hover:text-burgundy">Saved bag</a>
+              <a href="mailto:concierge@maisonelodie.example" class="block rounded-xl px-3 py-2 text-sm text-charcoal hover:bg-ivory hover:text-burgundy">Client services</a>
+            </div>
+          </details>
+
+          <a href="cart.html" class="inline-flex items-center gap-2 rounded-full bg-burgundy px-4 py-2.5 text-sm font-medium text-ivory hover:bg-burgundy/90 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold" aria-label="Shopping cart">
+            <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 0 0-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+            <span>Cart</span>
+          </a>
+        </div>
+
+        <div class="order-4 flex w-full justify-center md:order-4 md:w-auto md:flex-1 md:justify-end">
+          <ul class="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
+            <li><a href="index.html" class="text-sm font-medium text-charcoal hover:text-burgundy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Home</a></li>
+            <li><a href="catalog.html" class="text-sm font-medium text-charcoal hover:text-burgundy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Catalog</a></li>
+            <li><a href="cart.html" class="text-sm font-medium text-burgundy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded" aria-current="page">Cart</a></li>
+            <li><a href="checkout.html" class="text-sm font-medium text-charcoal hover:text-burgundy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Checkout</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <!-- End canonical navbar -->
+
+  <main>
+    <section class="border-b border-charcoal/10 bg-white" aria-labelledby="cart-heading">
+      <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+        <nav aria-label="Breadcrumb" class="mb-4">
+          <ol class="flex flex-wrap items-center gap-2 text-sm text-charcoal/60">
+            <li><a href="index.html" class="hover:text-burgundy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Home</a></li>
+            <li aria-hidden="true">/</li>
+            <li class="text-charcoal" aria-current="page">Cart</li>
+          </ol>
+        </nav>
+        <h1 id="cart-heading" class="font-heading text-3xl font-bold text-charcoal sm:text-4xl">Your Cart</h1>
+        <p class="mt-2 max-w-2xl text-charcoal/70">Three curated pieces waiting to become yours.</p>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8" aria-labelledby="cart-contents-heading">
+      <h2 id="cart-contents-heading" class="sr-only">Cart items and order summary</h2>
+      <div class="grid grid-cols-1 gap-10 lg:grid-cols-3">
+        <div class="lg:col-span-2">
+          <ul class="flex flex-col gap-6">
+            <li class="rounded border border-charcoal/10 bg-white p-4 sm:p-6">
+              <div class="flex flex-col gap-6 sm:flex-row">
+                <a href="product.html" class="shrink-0 overflow-hidden rounded bg-ivory">
+                   <img src="assets/images/products/robe-elodie.webp" alt="Robe Élodie — model wearing a red party dress in a mirrored studio" width="96" height="96" loading="lazy" class="h-24 w-24 max-w-full object-cover">
+                </a>
+                <div class="flex flex-1 flex-col justify-between gap-4 sm:flex-row sm:items-start">
+                  <div>
+                    <h3 class="font-heading text-lg font-semibold text-charcoal">
+                      <a href="product.html" class="hover:text-burgundy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Robe Élodie</a>
+                    </h3>
+                    <p class="mt-1 text-sm text-charcoal/60">Red party dress</p>
+                    <p class="mt-1 text-sm text-charcoal/70">Size: <span class="font-medium">M</span></p>
+                    <p class="mt-3 text-sm font-medium text-burgundy">€245 each</p>
+                  </div>
+                  <div class="flex flex-col items-start gap-3 sm:items-end">
+                    <label for="qty-robe" class="sr-only">Quantity for Robe Élodie</label>
+                    <input id="qty-robe" name="qty-robe" type="number" min="0" value="1" class="w-20 rounded border border-charcoal/20 bg-white px-3 py-2 text-sm text-charcoal focus:border-burgundy focus:outline-none focus:ring-1 focus:ring-burgundy" aria-label="Quantity">
+                    <p class="text-base font-semibold text-charcoal">€245.00</p>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="rounded border border-charcoal/10 bg-white p-4 sm:p-6">
+              <div class="flex flex-col gap-6 sm:flex-row">
+                <a href="product.html" class="shrink-0 overflow-hidden rounded bg-ivory">
+                   <img src="assets/images/products/blouse-amelie.webp" alt="Blouse Amélie — satin sleeveless blouse in soft studio light" width="96" height="96" loading="lazy" class="h-24 w-24 max-w-full object-cover">
+                </a>
+                <div class="flex flex-1 flex-col justify-between gap-4 sm:flex-row sm:items-start">
+                  <div>
+                    <h3 class="font-heading text-lg font-semibold text-charcoal">
+                      <a href="product.html" class="hover:text-burgundy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Blouse Amélie</a>
+                    </h3>
+                    <p class="mt-1 text-sm text-charcoal/60">Satin sleeveless blouse</p>
+                    <p class="mt-1 text-sm text-charcoal/70">Size: <span class="font-medium">S</span></p>
+                    <p class="mt-3 text-sm font-medium text-burgundy">€128 each</p>
+                  </div>
+                  <div class="flex flex-col items-start gap-3 sm:items-end">
+                    <label for="qty-blouse" class="sr-only">Quantity for Blouse Amélie</label>
+                    <input id="qty-blouse" name="qty-blouse" type="number" min="0" value="2" class="w-20 rounded border border-charcoal/20 bg-white px-3 py-2 text-sm text-charcoal focus:border-burgundy focus:outline-none focus:ring-1 focus:ring-burgundy" aria-label="Quantity">
+                    <p class="text-base font-semibold text-charcoal">€256.00</p>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="rounded border border-charcoal/10 bg-white p-4 sm:p-6">
+              <div class="flex flex-col gap-6 sm:flex-row">
+                <a href="product.html" class="shrink-0 overflow-hidden rounded bg-ivory">
+                   <img src="assets/images/products/veste-camille.webp" alt="Veste Camille — red tailored suit jacket in a fashion editorial portrait" width="96" height="96" loading="lazy" class="h-24 w-24 max-w-full object-cover">
+                </a>
+                <div class="flex flex-1 flex-col justify-between gap-4 sm:flex-row sm:items-start">
+                  <div>
+                    <h3 class="font-heading text-lg font-semibold text-charcoal">
+                      <a href="product.html" class="hover:text-burgundy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Veste Camille</a>
+                    </h3>
+                    <p class="mt-1 text-sm text-charcoal/60">Red tailored suit jacket</p>
+                    <p class="mt-1 text-sm text-charcoal/70">Size: <span class="font-medium">L</span></p>
+                    <p class="mt-3 text-sm font-medium text-burgundy">€395 each</p>
+                  </div>
+                  <div class="flex flex-col items-start gap-3 sm:items-end">
+                    <label for="qty-jacket" class="sr-only">Quantity for Veste Camille</label>
+                    <input id="qty-jacket" name="qty-jacket" type="number" min="0" value="1" class="w-20 rounded border border-charcoal/20 bg-white px-3 py-2 text-sm text-charcoal focus:border-burgundy focus:outline-none focus:ring-1 focus:ring-burgundy" aria-label="Quantity">
+                    <p class="text-base font-semibold text-charcoal">€395.00</p>
+                  </div>
+                </div>
+              </div>
+            </li>
+          </ul>
+
+        </div>
+
+        <aside class="h-fit rounded border border-charcoal/10 bg-white p-6 lg:sticky lg:top-24" aria-labelledby="summary-heading">
+          <h2 id="summary-heading" class="font-heading text-xl font-semibold text-charcoal">Order Summary</h2>
+          <dl class="mt-6 space-y-4 text-sm">
+            <div class="flex items-center justify-between">
+              <dt class="text-charcoal/70">Subtotal</dt>
+              <dd class="font-medium text-charcoal">€896.00</dd>
+            </div>
+            <div class="flex items-center justify-between">
+              <dt class="text-charcoal/70">Estimated tax (10%)</dt>
+              <dd class="font-medium text-charcoal">€89.60</dd>
+            </div>
+            <div class="flex items-center justify-between">
+              <dt class="text-charcoal/70">Shipping</dt>
+              <dd class="font-medium text-gold">Free</dd>
+            </div>
+            <div class="border-t border-charcoal/10 pt-4">
+              <div class="flex items-center justify-between text-base font-semibold">
+                <dt>Total</dt>
+                <dd class="text-burgundy">€985.60</dd>
+              </div>
+            </div>
+          </dl>
+          <a href="checkout.html" class="mt-6 inline-flex w-full items-center justify-center gap-2 rounded bg-burgundy px-6 py-3 text-sm font-semibold text-ivory hover:bg-burgundy/90 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold">
+            Proceed to Checkout
+          </a>
+          <a href="catalog.html" class="mt-3 inline-flex w-full items-center justify-center rounded border border-charcoal/20 px-6 py-3 text-sm font-semibold text-charcoal hover:border-burgundy hover:text-burgundy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold">
+            Continue Shopping
+          </a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- Canonical footer source-of-truth: copy this block unchanged to every page -->
+  <footer class="border-t border-charcoal/10 bg-charcoal text-ivory">
+    <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+      <div class="flex flex-col gap-6 border-b border-ivory/10 pb-8 md:flex-row md:items-center md:justify-between">
+        <a href="index.html" class="inline-flex items-center rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-gold">
+          <img src="assets/images/logo.svg" alt="Maison Élodie" width="220" height="52" class="h-10 w-auto max-w-full">
+        </a>
+        <p class="max-w-xl text-sm text-ivory/70">Maison Élodie curates polished essentials with an ivory, burgundy, gold, and charcoal wardrobe palette.</p>
+      </div>
+
+      <div class="grid gap-8 pt-8 md:grid-cols-3">
+        <section aria-labelledby="footer-categories-cart">
+          <h2 id="footer-categories-cart" class="text-sm font-semibold uppercase tracking-[0.24em] text-gold">Categories</h2>
+          <ul class="mt-4 space-y-3 text-sm text-ivory/80">
+            <li><a href="catalog.html" class="hover:text-gold focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Footwear</a></li>
+            <li><a href="catalog.html" class="hover:text-gold focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Shirts</a></li>
+            <li><a href="catalog.html" class="hover:text-gold focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Pants</a></li>
+            <li><a href="catalog.html" class="hover:text-gold focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Accessories</a></li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="footer-legal-cart">
+          <h2 id="footer-legal-cart" class="text-sm font-semibold uppercase tracking-[0.24em] text-gold">Legal</h2>
+          <ul class="mt-4 space-y-3 text-sm text-ivory/80">
+            <li><a href="index.html" class="hover:text-gold focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Terms and Conditions</a></li>
+            <li><a href="index.html" class="hover:text-gold focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Privacy Policy</a></li>
+            <li><a href="index.html" class="hover:text-gold focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">About the Brand</a></li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="footer-contact-cart">
+          <h2 id="footer-contact-cart" class="text-sm font-semibold uppercase tracking-[0.24em] text-gold">Contact</h2>
+          <ul class="mt-4 space-y-3 text-sm text-ivory/80">
+            <li><a href="mailto:concierge@maisonelodie.example" class="hover:text-gold focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">concierge@maisonelodie.example</a></li>
+            <li><a href="tel:+33184123456" class="hover:text-gold focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">+33 1 84 12 34 56</a></li>
+            <li>12 Rue des Ateliers, Paris</li>
+          </ul>
+        </section>
+      </div>
+
+      <p class="mt-8 text-sm text-ivory/55">© 2026 Maison Élodie. All rights reserved.</p>
+    </div>
+  </footer>
+  <!-- End canonical footer -->
+</body>
+</html>
