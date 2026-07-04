@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maison Élodie | Catalog — Shop the Collection</title>
+  <meta name="description" content="Browse the Maison Élodie catalog: timeless dresses, blouses, coats, and accessories in our signature burgundy, ivory, charcoal, and gold palette.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="output.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Maison Élodie",
+    "url": "/",
+    "logo": "/assets/images/logo.svg"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "/index.html" },
+      { "@type": "ListItem", "position": 2, "name": "Catalog", "item": "/catalog.html" }
+    ]
+  }
+  </script>
+</head>
+<body class="bg-ivory font-body text-charcoal antialiased">
+  <!-- Canonical navbar source-of-truth: copy this block unchanged to every page -->
+  <header class="sticky top-0 z-50 border-b border-charcoal/10 bg-ivory/95 backdrop-blur">
+    <nav class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8" aria-label="Main navigation">
+      <div class="flex flex-wrap items-center gap-4 py-4 md:flex-nowrap md:gap-6">
+        <a href="index.html" class="flex shrink-0 items-center rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-gold">
+          <img src="assets/images/logo.svg" alt="Maison Élodie" width="220" height="52" class="h-10 w-auto max-w-full">
+        </a>
+
+        <form class="order-3 w-full md:order-2 md:flex-1" action="catalog.html" method="get" role="search">
+          <label for="site-search-catalog" class="sr-only">Search the collection</label>
+          <div class="relative">
+            <svg class="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-charcoal/45" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m21 21-4.35-4.35M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z"/></svg>
+            <input id="site-search-catalog" name="query" type="search" placeholder="Search dresses, shirts, bags..." class="w-full rounded-full border border-charcoal/15 bg-white px-11 py-2.5 text-sm text-charcoal placeholder:text-charcoal/45 focus:border-burgundy focus:outline-none focus:ring-2 focus:ring-burgundy/20">
+          </div>
+        </form>
+
+        <div class="order-2 ml-auto flex items-center gap-2 md:order-3 md:ml-0">
+          <details class="group relative">
+            <summary class="inline-flex cursor-pointer list-none items-center gap-2 rounded-full border border-charcoal/15 bg-white px-4 py-2.5 text-sm font-medium text-charcoal hover:border-burgundy hover:text-burgundy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold">
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2m16-10a4 4 0 1 1-8 0 4 4 0 0 1 8 0Zm-8 0a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z"/></svg>
+              <span class="hidden sm:inline">Account</span>
+            </summary>
+            <div class="absolute right-0 top-full z-50 mt-3 hidden w-56 rounded-2xl border border-charcoal/10 bg-white p-3 shadow-lg group-open:block">
+              <p class="px-3 pb-2 text-sm font-semibold uppercase tracking-[0.24em] text-charcoal/45">Client menu</p>
+              <a href="checkout.html" class="block rounded-xl px-3 py-2 text-sm text-charcoal hover:bg-ivory hover:text-burgundy">Guest checkout</a>
+              <a href="cart.html" class="block rounded-xl px-3 py-2 text-sm text-charcoal hover:bg-ivory hover:text-burgundy">Saved bag</a>
+              <a href="mailto:concierge@maisonelodie.example" class="block rounded-xl px-3 py-2 text-sm text-charcoal hover:bg-ivory hover:text-burgundy">Client services</a>
+            </div>
+          </details>
+
+          <a href="cart.html" class="inline-flex items-center gap-2 rounded-full bg-burgundy px-4 py-2.5 text-sm font-medium text-ivory hover:bg-burgundy/90 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold" aria-label="Shopping cart">
+            <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 0 0-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+            <span>Cart</span>
+          </a>
+        </div>
+
+        <div class="order-4 flex w-full justify-center md:order-4 md:w-auto md:flex-1 md:justify-end">
+          <ul class="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
+            <li><a href="index.html" class="text-sm font-medium text-charcoal hover:text-burgundy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Home</a></li>
+            <li><a href="catalog.html" class="text-sm font-medium text-burgundy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded" aria-current="page">Catalog</a></li>
+            <li><a href="cart.html" class="text-sm font-medium text-charcoal hover:text-burgundy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Cart</a></li>
+            <li><a href="checkout.html" class="text-sm font-medium text-charcoal hover:text-burgundy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Checkout</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <!-- End canonical navbar -->
+
+  <main>
+    <section class="border-b border-charcoal/10 bg-white" aria-labelledby="catalog-heading">
+      <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+        <nav aria-label="Breadcrumb" class="mb-4">
+          <ol class="flex flex-wrap items-center gap-2 text-sm text-charcoal/60">
+            <li><a href="index.html" class="hover:text-burgundy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Home</a></li>
+            <li aria-hidden="true">/</li>
+            <li class="text-charcoal" aria-current="page">Catalog</li>
+          </ol>
+        </nav>
+        <h1 id="catalog-heading" class="font-heading text-3xl font-bold text-charcoal sm:text-4xl">The Collection</h1>
+        <p class="mt-2 max-w-2xl text-charcoal/70">Twenty curated pieces designed for effortless French-inspired elegance.</p>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8" aria-labelledby="filters-heading">
+      <h2 id="filters-heading" class="sr-only">Filter products</h2>
+      <form class="flex flex-col gap-4 rounded border border-charcoal/10 bg-white p-4 sm:flex-row sm:items-end sm:justify-between" action="#" method="get">
+        <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+          <div class="flex flex-col gap-1">
+            <label for="filter-category" class="text-sm font-semibold uppercase tracking-wider text-charcoal/70">Category</label>
+            <select id="filter-category" name="category" class="rounded border border-charcoal/20 bg-ivory px-3 py-2 text-sm text-charcoal focus:border-burgundy focus:outline-none focus:ring-1 focus:ring-burgundy">
+              <option value="all">All categories</option>
+              <option value="dresses">Dresses</option>
+              <option value="tops">Tops &amp; Blouses</option>
+              <option value="outerwear">Outerwear</option>
+              <option value="trousers">Trousers</option>
+              <option value="jackets">Jackets</option>
+              <option value="accessories">Shoes &amp; Bags</option>
+            </select>
+          </div>
+          <div class="flex flex-col gap-1">
+            <label for="filter-size" class="text-sm font-semibold uppercase tracking-wider text-charcoal/70">Size</label>
+            <select id="filter-size" name="size" class="rounded border border-charcoal/20 bg-ivory px-3 py-2 text-sm text-charcoal focus:border-burgundy focus:outline-none focus:ring-1 focus:ring-burgundy">
+              <option value="all">All sizes</option>
+              <option value="xs">XS</option>
+              <option value="s">S</option>
+              <option value="m">M</option>
+              <option value="l">L</option>
+              <option value="xl">XL</option>
+            </select>
+          </div>
+        </div>
+        <button type="submit" class="inline-flex items-center justify-center rounded bg-burgundy px-5 py-2 text-sm font-semibold text-ivory hover:bg-burgundy/90 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold">Apply Filters</button>
+      </form>
+    </section>
+
+    <section class="mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:px-8" aria-labelledby="catalog-grid-heading">
+      <h2 id="catalog-grid-heading" class="sr-only">Product grid</h2>
+      <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+        <article class="group flex flex-col overflow-hidden rounded bg-white shadow-sm transition hover:shadow-md">
+          <a href="product.html" class="block overflow-hidden bg-ivory">
+            <img src="assets/images/products/robe-elodie.webp" alt="Robe Élodie — model wearing a red party dress in a mirrored studio" width="400" height="500" loading="lazy" class="h-64 w-full max-w-full object-cover transition duration-300 group-hover:scale-105">
+          </a>
+          <div class="flex flex-1 flex-col p-4">
+            <h3 class="font-heading text-lg font-semibold text-charcoal"><a href="product.html" class="hover:text-burgundy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Robe Élodie</a></h3>
+            <p class="mt-1 text-sm text-charcoal/60">Red party dress</p>
+            <p class="mt-auto pt-3 text-base font-semibold text-burgundy">€245</p>
+          </div>
+        </article>
+
+        <article class="group flex flex-col overflow-hidden rounded bg-white shadow-sm transition hover:shadow-md">
+          <a href="product.html" class="block overflow-hidden bg-ivory">
+            <img src="assets/images/products/blouse-amelie.webp" alt="Blouse Amélie — satin sleeveless blouse in soft studio light" width="400" height="500" loading="lazy" class="h-64 w-full max-w-full object-cover transition duration-300 group-hover:scale-105">
+          </a>
+          <div class="flex flex-1 flex-col p-4">
+            <h3 class="font-heading text-lg font-semibold text-charcoal"><a href="product.html" class="hover:text-burgundy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Blouse Amélie</a></h3>
+            <p class="mt-1 text-sm text-charcoal/60">Satin sleeveless blouse</p>
+            <p class="mt-auto pt-3 text-base font-semibold text-burgundy">€128</p>
+          </div>
+        </article>
+
+        <article class="group flex flex-col overflow-hidden rounded bg-white shadow-sm transition hover:shadow-md">
+          <a href="product.html" class="block overflow-hidden bg-ivory">
+            <img src="assets/images/products/veste-camille.webp" alt="Veste Camille — red tailored suit jacket in a fashion editorial portrait" width="400" height="500" loading="lazy" class="h-64 w-full max-w-full object-cover transition duration-300 group-hover:scale-105">
+          </a>
+          <div class="flex flex-1 flex-col p-4">
+            <h3 class="font-heading text-lg font-semibold text-charcoal"><a href="product.html" class="hover:text-burgundy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Veste Camille</a></h3>
+            <p class="mt-1 text-sm text-charcoal/60">Red tailored suit jacket</p>
+            <p class="mt-auto pt-3 text-base font-semibold text-burgundy">€395</p>
+          </div>
+        </article>
+
+        <article class="group flex flex-col overflow-hidden rounded bg-white shadow-sm transition hover:shadow-md">
+          <a href="product.html" class="block overflow-hidden bg-ivory">
+            <img src="assets/images/products/pantalon-margot.webp" alt="Pantalon Margot — khaki trousers styled with a striped knit top" width="400" height="500" loading="lazy" class="h-64 w-full max-w-full object-cover transition duration-300 group-hover:scale-105">
+          </a>
+          <div class="flex flex-1 flex-col p-4">
+            <h3 class="font-heading text-lg font-semibold text-charcoal"><a href="product.html" class="hover:text-burgundy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Pantalon Margot</a></h3>
+            <p class="mt-1 text-sm text-charcoal/60">Khaki tailored trousers</p>
+            <p class="mt-auto pt-3 text-base font-semibold text-burgundy">€175</p>
+          </div>
+        </article>
+
+        <article class="group flex flex-col overflow-hidden rounded bg-white shadow-sm transition hover:shadow-md">
+          <a href="product.html" class="block overflow-hidden bg-ivory">
+            <img src="assets/images/products/veste-lucie.webp" alt="Veste Lucie — model in a red suit jacket removing sunglasses" width="400" height="500" loading="lazy" class="h-64 w-full max-w-full object-cover transition duration-300 group-hover:scale-105">
+          </a>
+          <div class="flex flex-1 flex-col p-4">
+            <h3 class="font-heading text-lg font-semibold text-charcoal"><a href="product.html" class="hover:text-burgundy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Veste Lucie</a></h3>
+            <p class="mt-1 text-sm text-charcoal/60">Red suit jacket</p>
+            <p class="mt-auto pt-3 text-base font-semibold text-burgundy">€210</p>
+          </div>
+        </article>
+
+        <article class="group flex flex-col overflow-hidden rounded bg-white shadow-sm transition hover:shadow-md">
+          <a href="product.html" class="block overflow-hidden bg-ivory">
+            <img src="assets/images/products/chemise-colette.webp" alt="Chemise Colette — lace sleeve blouse detail in soft neutral light" width="400" height="500" loading="lazy" class="h-64 w-full max-w-full object-cover transition duration-300 group-hover:scale-105">
+          </a>
+          <div class="flex flex-1 flex-col p-4">
+            <h3 class="font-heading text-lg font-semibold text-charcoal"><a href="product.html" class="hover:text-burgundy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Chemise Colette</a></h3>
+            <p class="mt-1 text-sm text-charcoal/60">Lace sleeve blouse</p>
+            <p class="mt-auto pt-3 text-base font-semibold text-burgundy">€98</p>
+          </div>
+        </article>
+
+        <article class="group flex flex-col overflow-hidden rounded bg-white shadow-sm transition hover:shadow-md">
+          <a href="product.html" class="block overflow-hidden bg-ivory">
+            <img src="assets/images/products/pantalon-simone.webp" alt="Pantalon Simone — relaxed trousers in a summer street-style look" width="400" height="500" loading="lazy" class="h-64 w-full max-w-full object-cover transition duration-300 group-hover:scale-105">
+          </a>
+          <div class="flex flex-1 flex-col p-4">
+            <h3 class="font-heading text-lg font-semibold text-charcoal"><a href="product.html" class="hover:text-burgundy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Pantalon Simone</a></h3>
+            <p class="mt-1 text-sm text-charcoal/60">Relaxed summer trousers</p>
+            <p class="mt-auto pt-3 text-base font-semibold text-burgundy">€155</p>
+          </div>
+        </article>
+
+        <article class="group flex flex-col overflow-hidden rounded bg-white shadow-sm transition hover:shadow-md">
+          <a href="product.html" class="block overflow-hidden bg-ivory">
+            <img src="assets/images/products/sac-isabelle.webp" alt="Sac Isabelle — red handbag with gold clasp detail" width="400" height="500" loading="lazy" class="h-64 w-full max-w-full object-cover transition duration-300 group-hover:scale-105">
+          </a>
+          <div class="flex flex-1 flex-col p-4">
+            <h3 class="font-heading text-lg font-semibold text-charcoal"><a href="product.html" class="hover:text-burgundy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Sac Isabelle</a></h3>
+            <p class="mt-1 text-sm text-charcoal/60">Red handbag with gold detail</p>
+            <p class="mt-auto pt-3 text-base font-semibold text-burgundy">€65</p>
+          </div>
+        </article>
+
+        <article class="group flex flex-col overflow-hidden rounded bg-white shadow-sm transition hover:shadow-md">
+          <a href="product.html" class="block overflow-hidden bg-ivory">
+            <img src="assets/images/products/veste-juliette.webp" alt="Veste Juliette — tailored blazer with a blue-and-white suit portrait" width="400" height="500" loading="lazy" class="h-64 w-full max-w-full object-cover transition duration-300 group-hover:scale-105">
+          </a>
+          <div class="flex flex-1 flex-col p-4">
+            <h3 class="font-heading text-lg font-semibold text-charcoal"><a href="product.html" class="hover:text-burgundy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Veste Juliette</a></h3>
+            <p class="mt-1 text-sm text-charcoal/60">Blue-and-white tailored blazer</p>
+            <p class="mt-auto pt-3 text-base font-semibold text-burgundy">€285</p>
+          </div>
+        </article>
+
+        <article class="group flex flex-col overflow-hidden rounded bg-white shadow-sm transition hover:shadow-md">
+          <a href="product.html" class="block overflow-hidden bg-ivory">
+            <img src="assets/images/products/robe-sophie.webp" alt="Robe Sophie — off-shoulder cocktail dress portrait" width="400" height="500" loading="lazy" class="h-64 w-full max-w-full object-cover transition duration-300 group-hover:scale-105">
+          </a>
+          <div class="flex flex-1 flex-col p-4">
+            <h3 class="font-heading text-lg font-semibold text-charcoal"><a href="product.html" class="hover:text-burgundy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Robe Sophie</a></h3>
+            <p class="mt-1 text-sm text-charcoal/60">Off-shoulder cocktail dress</p>
+            <p class="mt-auto pt-3 text-base font-semibold text-burgundy">€220</p>
+          </div>
+        </article>
+
+        <article class="group flex flex-col overflow-hidden rounded bg-white shadow-sm transition hover:shadow-md">
+          <a href="product.html" class="block overflow-hidden bg-ivory">
+            <img src="assets/images/products/veste-alexandre.webp" alt="Veste Alexandre — smiling portrait in a structured blazer" width="400" height="500" loading="lazy" class="h-64 w-full max-w-full object-cover transition duration-300 group-hover:scale-105">
+          </a>
+          <div class="flex flex-1 flex-col p-4">
+            <h3 class="font-heading text-lg font-semibold text-charcoal"><a href="product.html" class="hover:text-burgundy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Veste Alexandre</a></h3>
+            <p class="mt-1 text-sm text-charcoal/60">Structured blazer portrait</p>
+            <p class="mt-auto pt-3 text-base font-semibold text-burgundy">€165</p>
+          </div>
+        </article>
+
+        <article class="group flex flex-col overflow-hidden rounded bg-white shadow-sm transition hover:shadow-md">
+          <a href="product.html" class="block overflow-hidden bg-ivory">
+            <img src="assets/images/products/pantalon-clemence.webp" alt="Pantalon Clémence — tailored trousers styled against a blue studio backdrop" width="400" height="500" loading="lazy" class="h-64 w-full max-w-full object-cover transition duration-300 group-hover:scale-105">
+          </a>
+          <div class="flex flex-1 flex-col p-4">
+            <h3 class="font-heading text-lg font-semibold text-charcoal"><a href="product.html" class="hover:text-burgundy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Pantalon Clémence</a></h3>
+            <p class="mt-1 text-sm text-charcoal/60">Studio-tailored trousers</p>
+            <p class="mt-auto pt-3 text-base font-semibold text-burgundy">€135</p>
+          </div>
+        </article>
+
+        <article class="group flex flex-col overflow-hidden rounded bg-white shadow-sm transition hover:shadow-md">
+          <a href="product.html" class="block overflow-hidden bg-ivory">
+            <img src="assets/images/products/blouse-marguerite.webp" alt="Blouse Marguerite — striped blouse with a soft editorial pose" width="400" height="500" loading="lazy" class="h-64 w-full max-w-full object-cover transition duration-300 group-hover:scale-105">
+          </a>
+          <div class="flex flex-1 flex-col p-4">
+            <h3 class="font-heading text-lg font-semibold text-charcoal"><a href="product.html" class="hover:text-burgundy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Blouse Marguerite</a></h3>
+            <p class="mt-1 text-sm text-charcoal/60">Striped blouse</p>
+            <p class="mt-auto pt-3 text-base font-semibold text-burgundy">€142</p>
+          </div>
+        </article>
+
+        <article class="group flex flex-col overflow-hidden rounded bg-white shadow-sm transition hover:shadow-md">
+          <a href="product.html" class="block overflow-hidden bg-ivory">
+            <img src="assets/images/products/veste-henri.webp" alt="Veste Henri — business blazer portrait looking to the side" width="400" height="500" loading="lazy" class="h-64 w-full max-w-full object-cover transition duration-300 group-hover:scale-105">
+          </a>
+          <div class="flex flex-1 flex-col p-4">
+            <h3 class="font-heading text-lg font-semibold text-charcoal"><a href="product.html" class="hover:text-burgundy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Veste Henri</a></h3>
+            <p class="mt-1 text-sm text-charcoal/60">Business blazer portrait</p>
+            <p class="mt-auto pt-3 text-base font-semibold text-burgundy">€425</p>
+          </div>
+        </article>
+
+        <article class="group flex flex-col overflow-hidden rounded bg-white shadow-sm transition hover:shadow-md">
+          <a href="product.html" class="block overflow-hidden bg-ivory">
+            <img src="assets/images/products/top-madeleine.webp" alt="Top Madeleine — embroidered women's top in soft daylight" width="400" height="500" loading="lazy" class="h-64 w-full max-w-full object-cover transition duration-300 group-hover:scale-105">
+          </a>
+          <div class="flex flex-1 flex-col p-4">
+            <h3 class="font-heading text-lg font-semibold text-charcoal"><a href="product.html" class="hover:text-burgundy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Top Madeleine</a></h3>
+            <p class="mt-1 text-sm text-charcoal/60">Embroidered women's top</p>
+            <p class="mt-auto pt-3 text-base font-semibold text-burgundy">€118</p>
+          </div>
+        </article>
+
+        <article class="group flex flex-col overflow-hidden rounded bg-white shadow-sm transition hover:shadow-md">
+          <a href="product.html" class="block overflow-hidden bg-ivory">
+            <img src="assets/images/products/robe-celeste.webp" alt="Robe Céleste — party fashion look in a silver studio" width="400" height="500" loading="lazy" class="h-64 w-full max-w-full object-cover transition duration-300 group-hover:scale-105">
+          </a>
+          <div class="flex flex-1 flex-col p-4">
+            <h3 class="font-heading text-lg font-semibold text-charcoal"><a href="product.html" class="hover:text-burgundy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Robe Céleste</a></h3>
+            <p class="mt-1 text-sm text-charcoal/60">Silver-studio party dress</p>
+            <p class="mt-auto pt-3 text-base font-semibold text-burgundy">€320</p>
+          </div>
+        </article>
+
+        <article class="group flex flex-col overflow-hidden rounded bg-white shadow-sm transition hover:shadow-md">
+          <a href="product.html" class="block overflow-hidden bg-ivory">
+            <img src="assets/images/products/pantalon-olivier.webp" alt="Pantalon Olivier — wide-leg summer trousers with sunglasses styling" width="400" height="500" loading="lazy" class="h-64 w-full max-w-full object-cover transition duration-300 group-hover:scale-105">
+          </a>
+          <div class="flex flex-1 flex-col p-4">
+            <h3 class="font-heading text-lg font-semibold text-charcoal"><a href="product.html" class="hover:text-burgundy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Pantalon Olivier</a></h3>
+            <p class="mt-1 text-sm text-charcoal/60">Wide-leg summer trousers</p>
+            <p class="mt-auto pt-3 text-base font-semibold text-burgundy">€148</p>
+          </div>
+        </article>
+
+        <article class="group flex flex-col overflow-hidden rounded bg-white shadow-sm transition hover:shadow-md">
+          <a href="product.html" class="block overflow-hidden bg-ivory">
+            <img src="assets/images/products/escarpins-victoire.webp" alt="Escarpins Victoire — high heels with hanging tassel detail" width="400" height="500" loading="lazy" class="h-64 w-full max-w-full object-cover transition duration-300 group-hover:scale-105">
+          </a>
+          <div class="flex flex-1 flex-col p-4">
+            <h3 class="font-heading text-lg font-semibold text-charcoal"><a href="product.html" class="hover:text-burgundy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Escarpins Victoire</a></h3>
+            <p class="mt-1 text-sm text-charcoal/60">Heels with tassel detail</p>
+            <p class="mt-auto pt-3 text-base font-semibold text-burgundy">€75</p>
+          </div>
+        </article>
+
+        <article class="group flex flex-col overflow-hidden rounded bg-white shadow-sm transition hover:shadow-md">
+          <a href="product.html" class="block overflow-hidden bg-ivory">
+            <img src="assets/images/products/blouse-camille.webp" alt="Blouse Camille — white lace layered tee styled as a blouse" width="400" height="500" loading="lazy" class="h-64 w-full max-w-full object-cover transition duration-300 group-hover:scale-105">
+          </a>
+          <div class="flex flex-1 flex-col p-4">
+            <h3 class="font-heading text-lg font-semibold text-charcoal"><a href="product.html" class="hover:text-burgundy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Blouse Camille</a></h3>
+            <p class="mt-1 text-sm text-charcoal/60">White lace layered blouse</p>
+            <p class="mt-auto pt-3 text-base font-semibold text-burgundy">€132</p>
+          </div>
+        </article>
+
+        <article class="group flex flex-col overflow-hidden rounded bg-white shadow-sm transition hover:shadow-md">
+          <a href="product.html" class="block overflow-hidden bg-ivory">
+            <img src="assets/images/products/robe-vivienne.webp" alt="Robe Vivienne — overhead studio shot of a red occasion dress" width="400" height="500" loading="lazy" class="h-64 w-full max-w-full object-cover transition duration-300 group-hover:scale-105">
+          </a>
+          <div class="flex flex-1 flex-col p-4">
+            <h3 class="font-heading text-lg font-semibold text-charcoal"><a href="product.html" class="hover:text-burgundy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Robe Vivienne</a></h3>
+            <p class="mt-1 text-sm text-charcoal/60">Red occasion dress</p>
+            <p class="mt-auto pt-3 text-base font-semibold text-burgundy">€380</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Canonical footer source-of-truth: copy this block unchanged to every page -->
+  <footer class="border-t border-charcoal/10 bg-charcoal text-ivory">
+    <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+      <div class="flex flex-col gap-6 border-b border-ivory/10 pb-8 md:flex-row md:items-center md:justify-between">
+        <a href="index.html" class="inline-flex items-center rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-gold">
+          <img src="assets/images/logo.svg" alt="Maison Élodie" width="220" height="52" class="h-10 w-auto max-w-full">
+        </a>
+        <p class="max-w-xl text-sm text-ivory/70">Maison Élodie curates polished essentials with an ivory, burgundy, gold, and charcoal wardrobe palette.</p>
+      </div>
+
+      <div class="grid gap-8 pt-8 md:grid-cols-3">
+        <section aria-labelledby="footer-categories-catalog">
+          <h2 id="footer-categories-catalog" class="text-sm font-semibold uppercase tracking-[0.24em] text-gold">Categories</h2>
+          <ul class="mt-4 space-y-3 text-sm text-ivory/80">
+            <li><a href="catalog.html" class="hover:text-gold focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Footwear</a></li>
+            <li><a href="catalog.html" class="hover:text-gold focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Shirts</a></li>
+            <li><a href="catalog.html" class="hover:text-gold focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Pants</a></li>
+            <li><a href="catalog.html" class="hover:text-gold focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Accessories</a></li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="footer-legal-catalog">
+          <h2 id="footer-legal-catalog" class="text-sm font-semibold uppercase tracking-[0.24em] text-gold">Legal</h2>
+          <ul class="mt-4 space-y-3 text-sm text-ivory/80">
+            <li><a href="index.html" class="hover:text-gold focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Terms and Conditions</a></li>
+            <li><a href="index.html" class="hover:text-gold focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">Privacy Policy</a></li>
+            <li><a href="index.html" class="hover:text-gold focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">About the Brand</a></li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="footer-contact-catalog">
+          <h2 id="footer-contact-catalog" class="text-sm font-semibold uppercase tracking-[0.24em] text-gold">Contact</h2>
+          <ul class="mt-4 space-y-3 text-sm text-ivory/80">
+            <li><a href="mailto:concierge@maisonelodie.example" class="hover:text-gold focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">concierge@maisonelodie.example</a></li>
+            <li><a href="tel:+33184123456" class="hover:text-gold focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded">+33 1 84 12 34 56</a></li>
+            <li>12 Rue des Ateliers, Paris</li>
+          </ul>
+        </section>
+      </div>
+
+      <p class="mt-8 text-sm text-ivory/55">© 2026 Maison Élodie. All rights reserved.</p>
+    </div>
+  </footer>
+  <!-- End canonical footer -->
+</body>
+</html>
