@@ -1,9 +1,12 @@
-# Documentation Placeholder
+# Documentation Evidence
 
-This directory is reserved for deployment evidence and project documentation artifacts.
+This directory stores deployment evidence and project documentation artifacts.
 
-## PageSpeed screenshot
+## PageSpeed screenshots
 
-`docs/pagespeed-home.png` does not exist yet. It should be added only after the site is deployed to a public URL and a PageSpeed Insights analysis has been run on the home page.
+Final PageSpeed Insights evidence is stored in:
+
+- `docs/pagespeed-mobile.png`
+- `docs/pagespeed-desktop.png`
 
 See the capture instructions in the root [`README.md`](../README.md).

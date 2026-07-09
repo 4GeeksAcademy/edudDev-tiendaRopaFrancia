@@ -56,10 +56,10 @@ A static, five-page online store for the fictional brand **Maison Élodie**, bui
 - [x] No JavaScript frameworks; only HTML + Tailwind CSS
 - [x] Semantic HTML and unique `<title>` / `<meta name="description">` on every page
 - [x] Schema.org JSON-LD: Organization on all pages; Product on product page; BreadcrumbList on catalog, product, cart, and checkout
-- [ ] Deployed to GitHub Pages with public URL *(pending user authorization)*
-- [ ] PageSpeed Insights score ≥ 80 on home page *(pending deployment)*
-- [ ] Minimum 5 feature branches merged via PRs to `main` *(pending PR creation/merge)*
-- [ ] Conventional commits across the history *(pending final merge)*
+- [x] Deployed to GitHub Pages with public URL
+- [x] PageSpeed Insights score ≥ 80 on home page
+- [x] Minimum 5 feature branches merged via PRs to `main`
+- [x] Conventional commits across the history
 
 ## Git / PR workflow checklist
 
@@ -69,8 +69,8 @@ A static, five-page online store for the fictional brand **Maison Élodie**, bui
   - `feature/catalog-product`
   - `feature/cart-checkout`
   - `feature/docs-polish`
-- [ ] Pull requests opened for each feature branch *(pending authorization)*
-- [ ] PRs merged to `main` with conventional commit messages *(pending authorization)*
+- [x] Pull requests opened for each feature branch
+- [x] PRs merged to `main` with conventional commit messages
 
 Planned commit types used across branches: `feat`, `style`, `docs`, `chore`.
 
@@ -83,33 +83,24 @@ Planned commit types used across branches: `feat`, `style`, `docs`, `chore`.
 - Body text renders at the browser default 16 px; no framework dependencies are present in `package.json`.
 - Responsive behavior at 375 px, 768 px, and 1440 px has been statically validated through mobile-first Tailwind classes; a browser-render pass is recommended before final submission.
 
-## PageSpeed evidence placeholder
+## PageSpeed evidence
 
-> **Status:** Deployment not yet authorized; no public URL exists.
+**Public URL:** https://4geeksacademy.github.io/edudDev-tiendaRopaFrancia/  
+**Date:** 2026-07-08  
+**Mobile Performance:** 92/100  
+**Desktop Performance:** 100/100
 
-Once the site is deployed to GitHub Pages, run PageSpeed Insights on the home page and replace the placeholder below with a screenshot or report link showing a score of **80 or higher**.
+![PageSpeed mobile score](docs/pagespeed-mobile.png)
 
-```markdown
-![PageSpeed Insights score ≥ 80](docs/pagespeed-home.png)
-**URL:** {deployment URL}/
-**Date:** YYYY-MM-DD
-**Score:** XX/100
-```
-
-### How to capture evidence
-
-1. Push `main` to GitHub and enable GitHub Pages in repository settings.
-2. Wait for the deployment to propagate.
-3. Visit [Google PageSpeed Insights](https://pagespeed.web.dev/).
-4. Enter the deployed home-page URL and run the Mobile analysis.
-5. Screenshot the score card and save it to `docs/pagespeed-home.png`.
-6. Update this section with the screenshot and score.
+![PageSpeed desktop score](docs/pagespeed-desktop.png)
 
 ## Deployment note
 
-GitHub Pages deployment is pending and must be enabled by the repository owner after the final branch is merged. Because opening a public deployment, creating pull requests, and pushing to remote require explicit authorization, those steps are intentionally left pending. No commit, push, PR, or screenshot was created during this apply batch.
+The site is deployed with GitHub Pages from the `main` branch and repository root:
 
-The Schema.org JSON-LD blocks use deployment-neutral root-relative paths (for example, `"url": "/"` and `"logo": "/assets/images/logo.svg"`) to avoid claiming a public deployment before one exists. After the site is deployed to GitHub Pages, validate the structured data against the real public URL and replace root-relative JSON-LD URLs with the absolute deployment URL before final submission.
+https://4geeksacademy.github.io/edudDev-tiendaRopaFrancia/
+
+The deployment was used for the final PageSpeed Insights validation.
 
 ## Asset and license notes
 
